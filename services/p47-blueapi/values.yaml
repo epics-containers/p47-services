@@ -1,4 +1,8 @@
 blueapi:
+  # TEMPORARY: test build from gilesknap fork for blueapi#1829 (open python_environment)
+  image:
+    repository: ghcr.io/gilesknap/blueapi
+    tag: "1.23.0-b1"
   debug:
     enabled: false
   # P47 BlueAPI needs more than the chart default 50 s to connect training-rig
@@ -131,7 +135,8 @@ oauth2:
       email_domains = [ "*" ]
       skip_auth_routes=[
       "GET=^/config/oidc",
-      "GET=^/healthz"
+      "GET=^/healthz",
+      "GET=^/api/v1/python_environment"
       ]
       whitelist_domains=["identity.diamond.ac.uk"]
   ingress:
