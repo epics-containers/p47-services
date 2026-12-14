@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../.helm-shared/values.schema.json
 
 ioc-instance:
-  image: ghcr.io/epics-containers/ioc-adaravis-runtime:R2-3ec6
+  image: ghcr.io/epics-containers/ioc-adaravis-runtime:R2-3ec8
 
   # comment change (for testing CI only)
 
